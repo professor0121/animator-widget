@@ -1,0 +1,10 @@
+@tailwind components;
+@tailwind utilities;
+
+.aw-split-text {
+	@apply aw-leading-tight;
+}
+
+.aw-split-unit {
+	@apply aw-inline-block;
+}

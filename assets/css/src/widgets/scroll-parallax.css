@@ -1,0 +1,6 @@
+@tailwind components;
+@tailwind utilities;
+
+.aw-scroll-parallax .aw-parallax-layer img {
+	@apply aw-w-full aw-h-full aw-object-cover;
+}

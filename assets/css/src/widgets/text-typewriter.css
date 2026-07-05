@@ -1,0 +1,10 @@
+@tailwind components;
+@tailwind utilities;
+
+.aw-typewriter {
+	@apply aw-min-h-[2rem];
+}
+
+.aw-typewriter-cursor {
+	@apply aw-align-middle;
+}

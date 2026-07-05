@@ -1,0 +1,11 @@
+@tailwind components;
+@tailwind utilities;
+
+.aw-before-after {
+	@apply aw-relative aw-w-full;
+}
+
+.aw-ba-label-before,
+.aw-ba-label-after {
+	@apply aw-z-20 aw-pointer-events-none;
+}

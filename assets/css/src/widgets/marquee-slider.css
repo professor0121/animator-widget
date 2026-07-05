@@ -1,0 +1,10 @@
+@tailwind components;
+@tailwind utilities;
+
+.aw-marquee {
+	@apply aw-w-full;
+}
+
+.aw-marquee-slide {
+	@apply aw-min-w-[12rem];
+}

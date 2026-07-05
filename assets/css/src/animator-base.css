@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scoped base styles — replaces Tailwind preflight within widget wrappers only. */
+@layer base {
+	.aw-widget {
+		box-sizing: border-box;
+	}
+
+	.aw-widget *,
+	.aw-widget *::before,
+	.aw-widget *::after {
+		box-sizing: inherit;
+	}
+}
+
+@layer components {
+	.aw-split-text {
+		visibility: hidden;
+	}
+
+	.aw-split-unit {
+		will-change: transform, opacity;
+	}
+
+	.aw-parallax-layer {
+		will-change: transform;
+	}
+
+	.aw-marquee-track {
+		will-change: transform;
+	}
+
+	.aw-before-after img {
+		display: block;
+		width: 100%;
+		height: auto;
+		user-select: none;
+		pointer-events: none;
+	}
+
+	.aw-ba-handle {
+		transform: translateX(-50%);
+		z-index: 10;
+	}
+
+	.aw-counter-value {
+		font-variant-numeric: tabular-nums;
+	}
+}
+
+@keyframes aw-marquee-left {
+	0% { transform: translateX(0); }
+	100% { transform: translateX(-50%); }
+}
+
+@keyframes aw-marquee-right {
+	0% { transform: translateX(-50%); }
+	100% { transform: translateX(0); }
+}
+
+.aw-marquee-track[style*="aw-marquee-left"] {
+	animation-name: aw-marquee-left;
+}
+
+.aw-marquee-track[style*="aw-marquee-right"] {
+	animation-name: aw-marquee-right;
+}

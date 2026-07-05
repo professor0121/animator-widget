@@ -1,0 +1,10 @@
+@tailwind components;
+@tailwind utilities;
+
+.aw-counter {
+	@apply aw-py-4;
+}
+
+.aw-counter-title {
+	@apply aw-text-gray-600;
+}
